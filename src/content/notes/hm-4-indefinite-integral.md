@@ -99,9 +99,6 @@ $$
 $$
 \int \frac{x^3 - 3x^2 + 3x - 1}{x^2}\,dx = \int \left( x - 3 + \frac{3}{x} - \frac{1}{x^2} \right) dx = \frac{1}{2}x^2 - 3x + 3\ln\lvert x\rvert + \frac{1}{x} + C
 $$
-
-**评注**：有理式积分的第一步永远是判断"假分式化真分式"或"拆项"——把复杂分式化为多项式和简单分式的组合，然后逐项套用基本积分表。
-
 :::
 
 :::example 例 2 · 三角恒等变换后积分
@@ -114,9 +111,6 @@ $$
 $$
 \int \tan^2 x\,dx = \int (\sec^2 x - 1)\,dx = \tan x - x + C
 $$
-
-**评注**：被积函数含有 $\tan^2 x$、$\cot^2 x$、$\sin^2 x$、$\cos^2 x$ 时，先利用三角恒等式化为基本积分表中的形式——这是处理三角函数的统一思路。
-
 :::
 
 :::example 例 3 · 半角公式降幂
@@ -129,9 +123,6 @@ $$
 $$
 \int \sin^2\frac{x}{2}\,dx = \int \frac{1 - \cos x}{2}\,dx = \frac{1}{2}(x - \sin x) + C
 $$
-
-**评注**：**降幂公式**是处理 $\sin^2$ / $\cos^2$ 的基本工具——$\sin^2\alpha = \frac{1-\cos2\alpha}{2}$，$\cos^2\alpha = \frac{1+\cos2\alpha}{2}$。本题中 $\alpha = x/2$，$2\alpha = x$。
-
 :::
 
 :::example 例 4 · 多项式除法化简
@@ -144,9 +135,6 @@ $$
 $$
 \int \frac{2x^4 + x^2 + 3}{x^2 + 1}\,dx = \int \left( 2x^2 - 1 + \frac{4}{x^2+1} \right) dx = \frac{2}{3}x^3 - x + 4\arctan x + C
 $$
-
-**评注**：假分式的积分流程：多项式除法 → 化为多项式 + 真分式 → 分别积分。
-
 :::
 
 ## 换元积分法
@@ -192,9 +180,6 @@ $$
 $$
 \int \frac{1}{a^2 + x^2}\,dx = \frac{1}{a^2} \int \frac{1}{1 + (\frac{x}{a})^2}\,dx = \frac{1}{a} \int \frac{1}{1 + (\frac{x}{a})^2}\,d\!\left(\frac{x}{a}\right) = \frac{1}{a}\arctan\frac{x}{a} + C
 $$
-
-**评注**：这是 $\int \frac{1}{a^2+x^2}dx$ 的通用公式，结果带 $\frac{1}{a}$ 系数——不要漏掉。
-
 :::
 
 :::example 例 2 · 拆项加换元
@@ -209,9 +194,6 @@ $$
 $$
 
 回代 $u = x+2$ 即得结果。
-
-**评注**：当分母是 $(x+a)^n$ 而分子含 $x$ 的多项式时，令 $u = x+a$ 是最直接的换元——将"平移"后的幂函数化开，拆项积分。
-
 :::
 
 :::example 例 3 · 平方差型裂项
@@ -224,9 +206,6 @@ $$
 $$
 \int \frac{1}{x^2 - a^2}\,dx = \frac{1}{2a} \int \left( \frac{1}{x-a} - \frac{1}{x+a} \right) dx = \frac{1}{2a} \ln\left\lvert \frac{x-a}{x+a} \right\rvert + C
 $$
-
-**评注**：分母可因式分解为 $(x-a)(x+a)$ 的有理式，标准方法是**部分分式裂项**。这个公式可以和 $\int \frac{1}{a^2+x^2}dx = \frac{1}{a}\arctan\frac{x}{a}$ 对比记忆——$+$ 号出 $\arctan$，$-$ 号出对数。
-
 :::
 
 :::example 例 4 · 正弦奇次幂凑微分
@@ -239,9 +218,6 @@ $$
 $$
 \int \sin^3 x\,dx = -\int (1 - \cos^2 x)\,d(\cos x) = -\cos x + \frac{1}{3}\cos^3 x + C
 $$
-
-**评注**：三角函数的奇次幂积分通用套路：**分出一个一次因子凑微分**，剩余偶次幂用恒等式 $\sin^2 + \cos^2 = 1$ 转化为单一函数。奇次幂是"容易"的情形。
-
 :::
 
 :::example 例 5 · 正切与余切的积分公式
@@ -256,9 +232,6 @@ $$
 $$
 \int \cot x\,dx = \int \frac{1}{\sin x}\,d(\sin x) = \ln\lvert\sin x\rvert + C
 $$
-
-**评注**：$\tan x = \frac{\sin x}{\cos x}$，分子恰为分母导数（相差负号），凑微分一步到位。这两个公式使用频率极高，建议记住。
-
 :::
 
 :::example 例 6 · 余弦平方降幂
@@ -271,9 +244,6 @@ $$
 $$
 \int \cos^2 x\,dx = \int \frac{1 + \cos2x}{2}\,dx = \frac{1}{2}x + \frac{1}{4}\sin2x + C
 $$
-
-**评注**：三角函数**偶次幂**的处理方式与奇次幂完全不同——用**降幂公式**化为一次式。奇次幂凑微分，偶次幂降幂，这是核心分界线。
-
 :::
 
 :::example 例 7 · 正割与余割的积分公式
@@ -293,9 +263,6 @@ $$
 $$
 \int \csc x\,dx = \ln\lvert\csc x - \cot x\rvert + C \quad \text{（同理）}
 $$
-
-**评注**：$\sec x$ 和 $\csc x$ 的积分公式使用频率极高。记忆技巧：$\sec$ 对应 $\sec + \tan$（都是正号），$\csc$ 对应 $\csc - \cot$（带减号）。
-
 :::
 
 :::example 例 8 · 积化和差
@@ -308,9 +275,6 @@ $$
 $$
 \int \cos3x \cos2x\,dx = \frac{1}{2}\int (\cos x + \cos5x)\,dx = \frac{1}{2}\sin x + \frac{1}{10}\sin5x + C
 $$
-
-**评注**：$\sin mx \cos nx$、$\sin mx \sin nx$、$\cos mx \cos nx$ 型一律用**积化和差**化为和差再逐项积分。
-
 :::
 
 ### 第二类换元法
@@ -352,9 +316,6 @@ $$
 &= \frac{a^2}{2}t + \frac{a^2}{4}\sin2t + C = \frac{a^2}{2}\arcsin\frac{x}{a} + \frac{1}{2}x\sqrt{a^2-x^2} + C
 \end{aligned}
 $$
-
-**评注**：最后回代时 $\sin2t = 2\sin t\cos t = 2 \cdot \frac{x}{a} \cdot \frac{\sqrt{a^2-x^2}}{a}$。借助 $\sin t = x/a$ 所确定的直角三角形来写出 $\cos t$。
-
 :::
 
 :::example 例 10 · 平方和根式的三角换元
@@ -367,9 +328,6 @@ $$
 $$
 \int \frac{a\sec^2 t}{a\sec t}\,dt = \int \sec t\,dt = \ln\lvert\sec t + \tan t\rvert + C = \ln\lvert x + \sqrt{x^2+a^2} \rvert + C
 $$
-
-**评注**：结果 $\ln\lvert x + \sqrt{x^2+a^2} \rvert$ 是一个常用公式，应记住。$\sqrt{x^2-a^2}$ 型同理可得 $\ln\lvert x + \sqrt{x^2-a^2} \rvert$。
-
 :::
 
 :::example 例 11 · 配方后凑反正弦
@@ -386,9 +344,6 @@ $$
 $$
 \int \frac{dx}{\sqrt{\frac{5}{4} - (x-\frac{1}{2})^2}} = \int \frac{d(x-\frac{1}{2})}{\sqrt{(\frac{\sqrt{5}}{2})^2 - (x-\frac{1}{2})^2}} = \arcsin\frac{2x-1}{\sqrt{5}} + C
 $$
-
-**评注**：根号内含二次三项式时的标准流程：**配方 → 凑微分 → 套 $\arcsin$ 或 $\ln$ 公式**。配方法看似简单，却最容易被忽略，一旦想不起来就容易卡住。
-
 :::
 
 #### 两类换元法对比
@@ -440,9 +395,6 @@ $$
 $$
 \int x\cos x\,dx = \int x\,d(\sin x) = x\sin x - \int \sin x\,dx = x\sin x + \cos x + C
 $$
-
-**评注**：$x$ 求导后变成 $1$（更简单），$\sin x$ 积分后仍是三角函数（保持），这正是分部积分期望的效果。
-
 :::
 
 :::example 例 2 · 两次分部降幂
@@ -461,9 +413,6 @@ $$
 $$
 \int x^2 e^x\,dx = x^2 e^x - 2(x-1)e^x + C = e^x(x^2 - 2x + 2) + C
 $$
-
-**评注**：$x^n$ 乘以 $e^x$（或 $\sin x$、$\cos x$）的积分，每做一次分部积分，$x^n$ 降一次幂。做 $n$ 次后幂函数消失，只留下指数/三角函数的积分。
-
 :::
 
 :::example 例 3 · 对数函数作 u
@@ -476,9 +425,6 @@ $$
 $$
 \int x\ln x\,dx = \int \ln x\,d\!\left(\frac{1}{2}x^2\right) = \frac{1}{2}x^2\ln x - \frac{1}{2}\int x^2 \cdot \frac{1}{x}\,dx = \frac{1}{2}x^2\ln x - \frac{1}{4}x^2 + C
 $$
-
-**评注**：$\ln x$ 求导后 $\to \frac{1}{x}$，幂次降低，乘积变简单——这正是 $\ln x$ 天然适合做 $u$ 的原因。
-
 :::
 
 :::example 例 4 · 反三角函数作 u
@@ -495,9 +441,6 @@ $$
 &= \frac{1}{2}x^2\arctan x - \frac{1}{2}(x - \arctan x) + C = \frac{1}{2}(x^2+1)\arctan x - \frac{1}{2}x + C
 \end{aligned}
 $$
-
-**评注**：反三角函数求导后变为有理函数，积分可继续处理。$\int \frac{x^2}{1+x^2}dx$ 的处理技巧是"加减常数拆项"——加 $1$ 减 $1$：$\frac{x^2}{1+x^2} = 1 - \frac{1}{1+x^2}$。
-
 :::
 
 :::example 例 5 · 循环型积分
@@ -519,9 +462,6 @@ $$
 $$
 I = \frac{1}{2}e^x(\sin x - \cos x) + C
 $$
-
-**评注**：$e^{ax}\sin bx$ 和 $e^{ax}\cos bx$ 型统称为**循环型积分**——分部两次后原积分重现，移项解方程即得结果。核心技巧是坚持"同一方向"分部（每次 $e^{ax}$ 作 $dv$，或每次三角作 $dv$）。
-
 :::
 
 :::example 例 6 · 正割三次方的分部积分
@@ -543,9 +483,6 @@ $$
 $$
 I = \frac{1}{2}\left( \sec x\tan x + \ln\lvert\sec x + \tan x\rvert \right) + C
 $$
-
-**评注**：$\sec^3 x$ 和 $\csc^3 x$ 是最常用的非基本积分公式之一。不需要每次都推导，记住结果更好：$\int \sec^3 x\,dx = \frac{1}{2}(\sec x\tan x + \ln\lvert\sec x+\tan x\rvert) + C$。
-
 :::
 
 :::example 例 7 · 先换元再分部
@@ -558,9 +495,6 @@ $$
 $$
 \int e^{\sqrt{x}}\,dx = 2\int t e^t\,dt = 2(te^t - e^t) + C = 2e^{\sqrt{x}}(\sqrt{x} - 1) + C
 $$
-
-**评注**：被积函数含 $\sqrt{x}$ 时，先令 $t = \sqrt{x}$ 换元化为多项式形式，再用前面学过的 $t e^t$ 分部积分。换元法和分部积分法经常配合使用——先换元简化被积函数的结构，再分部处理乘积。
-
 :::
 
 ## 有理函数的积分
@@ -595,9 +529,6 @@ $$
 $$
 \int \frac{x^2}{x^2+1}\,dx = \int \left(1 - \frac{1}{x^2+1}\right) dx = x - \arctan x + C
 $$
-
-**评注**：对于 $\frac{x^2}{x^2+1}$、$\frac{x}{x+1}$ 这类"次数差很小"的假分式，用**加减常数法**比长除法更快捷。
-
 :::
 
 :::example 例 2 · 配方后用反正切
@@ -614,9 +545,6 @@ $$
 $$
 \int \frac{1}{(x+1)^2+1}\,dx = \int \frac{d(x+1)}{1+(x+1)^2} = \arctan(x+1) + C
 $$
-
-**评注**：分母为不可分解的二次式时，统一套路：**配方 → 化为 $u^2 + a^2$ 形式 → $\frac{1}{a}\arctan\frac{u}{a}$**。
-
 :::
 
 :::example 例 3 · 单实根裂项
@@ -629,9 +557,6 @@ $$
 $$
 \int \frac{1}{(x-1)(x-2)}\,dx = \int \left( \frac{1}{x-2} - \frac{1}{x-1} \right) dx = \ln\left\lvert \frac{x-2}{x-1} \right\rvert + C
 $$
-
-**评注**：待定系数解法的快捷方式——对每个因式，把它在分母中对应的根代入等式中消去其他未知数。
-
 :::
 
 :::example 例 4 · 分子恰为分母导数
@@ -644,9 +569,6 @@ $$
 $$
 \int \frac{2x+3}{x^2+3x-10}\,dx = \int \frac{d(x^2+3x-10)}{x^2+3x-10} = \ln\lvert x^2+3x-10 \rvert + C
 $$
-
-**评注**：在做有理函数积分时，第一步永远是**检查分子是否为分母导数的常数倍**——如果是，一步到位 $\ln\lvert\text{分母}\rvert$，可以省去大量裂项工作。
-
 :::
 
 :::example 例 5 · 单根与二次质因式混合
@@ -662,9 +584,6 @@ $$
 &= \frac{2}{5}\ln\lvert 1+2x \rvert - \frac{1}{5}\ln(x^2+1) + \frac{1}{5}\arctan x + C
 \end{aligned}
 $$
-
-**评注**：混合因式的裂项对照通式：单根 $\to \frac{A}{x-a}$，二次质因式 $\to \frac{Bx+C}{x^2+Mx+N}$。分别积分时，单根出对数，二次质因式拆成 $\frac{x}{x^2+Mx+N}$（凑对数）和 $\frac{1}{x^2+Mx+N}$（配方出 $\arctan$）。
-
 :::
 
 :::example 例 6 · 重因式裂项
@@ -680,9 +599,6 @@ $$
 &= \frac{1}{4}\ln\left\lvert \frac{x+1}{x-1} \right\rvert - \frac{1}{2}\cdot\frac{1}{x-1} + C
 \end{aligned}
 $$
-
-**评注**：重因式 $(x-a)^n$ 的裂项包含从 $1$ 次到 $n$ 次的全部幂次。积分时：一次项出对数，高次项用 $\int (x-a)^{-k}dx = \frac{1}{1-k}(x-a)^{1-k}$。
-
 :::
 
 ### 三角函数有理式的积分（万能换元）

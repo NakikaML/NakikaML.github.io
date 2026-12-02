@@ -103,9 +103,6 @@ $$
 $$
 \int_{L}\sqrt{y}\,ds = \int_{0}^{1} \sqrt{x^2} \cdot \sqrt{1+(2x)^2}\,dx = \int_{0}^{1} x\sqrt{4x^2+1}\,dx = \frac{1}{12}(5\sqrt{5}-1)
 $$
-
-**评注**：$ds = \sqrt{1+(y')^2}\,dx$ 是直角坐标下最常用的弧长微元公式。
-
 :::
 
 :::example 例 2 · 用曲线方程化简被积函数
@@ -114,9 +111,6 @@ $$
 **思路**：注意到 $x+y=2$ 在 $L$ 上是常数，可从被积函数中提出。
 
 **解**：$\int_{L}(x+y)\,ds = \int_{L} 2\,ds = 2 \cdot |AB| = 2 \cdot 2\sqrt{2} = 4\sqrt{2}$。
-
-**评注**：将被积函数用曲线方程化简是常用技巧——$L$ 上的点始终满足 $L$ 的方程。
-
 :::
 
 :::example 例 3 · 分段光滑曲线的三段积分
@@ -131,9 +125,6 @@ $$
 - $\overline{BO}$（$y=x,\ 0\le x\le\sqrt{2}$）：$\int_{0}^{\sqrt{2}} e^{\sqrt{2}x}\sqrt{2}\,dx = e^2-1$
 
 合计：$\bigl(\frac{\pi}{2}+2\bigr)e^2-2$
-
-**评注**：分段曲线积分 = 各段之和。圆弧段利用 $x^2+y^2=$ 常数可以消去根号。
-
 :::
 
 :::example 例 4 · 空间螺旋线上的对弧长积分
@@ -146,9 +137,6 @@ $$
 $$
 \int_{\Gamma} = \sqrt{a^2+k^2}\int_{0}^{2\pi} (a^2+k^2t^2)\,dt = \frac{2}{3}\pi\sqrt{a^2+k^2}(3a^2+4\pi^2k^2)
 $$
-
-**评注**：螺旋线的弧长微元出乎意料地简单——$\sqrt{a^2+k^2}$ 是常数。
-
 :::
 
 #### 普通对称性
@@ -189,9 +177,6 @@ $L$ 为椭圆 $\frac{x^2}{4}+\frac{y^2}{3}=1$，周长为 $a$，求 $\oint_{L}(2
 $$
 \oint_{L}(3x^2+4y^2)\,ds = 12\oint_{L} ds = 12a
 $$
-
-**评注**：将曲线方程代入被积函数是本章反复使用的核心技巧。
-
 :::
 
 #### 轮换对称性
@@ -226,9 +211,6 @@ $$
 $$
 \text{原式} = \frac{2}{3}\oint_{L}(x^2+y^2+z^2)\,ds = \frac{2}{3}a^2 \cdot 2\pi a = \frac{4}{3}\pi a^3
 $$
-
-**评注**：$L$ 是半径为 $a$ 的球的大圆，周长为 $2\pi a$。轮换对称性将二元问题转化为三元对称问题，再用球面方程消去变量。
-
 :::
 
 #### 形心公式
@@ -249,9 +231,6 @@ $$
 **解（法一 · 轮换对称性）**：$\oint_{L} x\,ds = \frac{1}{3}\oint_{L}(x+y+z)\,ds = 0$。
 
 **解（法二 · 形心公式）**：形心在原点 $\bar{x}=0$，$\oint_{L} x\,ds = \bar{x} \cdot 2\pi a = 0$。
-
-**评注**：两种方法殊途同归。轮换对称性更通用；形心公式更快——只要知道形心位置。
-
 :::
 
 形心公式同样适用于第一类曲面积分和重积分：
@@ -351,9 +330,6 @@ $$
 $$
 \int_{L} xy\,dx = \int_{-1}^{1} y^2 \cdot y \cdot 2y\,dy = 2\int_{-1}^{1} y^4\,dy = \frac{4}{5}
 $$
-
-**评注**：选 $y$ 作参数只需一段——选择参数的第一原则仍是**避免拆分**。
-
 :::
 
 :::example 例 2 · 同一被积函数、不同路径的结果
@@ -364,9 +340,6 @@ $$
 **解**：(1) $\int_{0}^{\pi} a^2\sin^2 t \cdot (-a\sin t)\,dt = -a^3\int_{0}^{\pi}\sin^3 t\,dt = -\frac{4}{3}a^3$。
 
 (2) $y=0 \Rightarrow \int_{L} y^2\,dx = 0$。
-
-**评注**：曲线积分的值不仅取决于起点和终点，还与路径有关——这与后文"积分与路径无关"的条件形成对比。
-
 :::
 
 :::example 例 3 · 三条路径上的积分值对比
@@ -379,9 +352,6 @@ $$
 (2) $\int_{0}^{1}(2y^3\cdot y\cdot 2y + y^4)\,dy = \int_{0}^{1}5y^4\,dy = 1$。
 
 (3) $\overline{OA}: y=0 \Rightarrow 0$；$\overline{AB}: x=1,\ y:0\to 1 \Rightarrow \int_{0}^{1} dy = 1$。合计 $=1$。
-
-**评注**：三条路径结果相同——这不是巧合！$\frac{\partial P}{\partial y}=2x=\frac{\partial Q}{\partial x}$，这就是 10.3 节要讲的"积分与路径无关"的条件。
-
 :::
 
 :::example 例 4 · 空间直线段上的对坐标积分
@@ -394,9 +364,6 @@ $$
 $$
 \int_{\Gamma} = \int_{1}^{0} (27t^3\cdot 3 + 3t\cdot 4t^2\cdot 2 - 9t^2\cdot 2t\cdot t)\,dt = \int_{1}^{0} (105t^3-18t^4)\,dt = -\frac{453}{20}
 $$
-
-**评注**：空间直线参数化：各分量同除方向数即得 $t$ 的系数。
-
 :::
 
 #### 对称性
@@ -488,9 +455,6 @@ $$
 $$
 \oint_{L} = \iint_{D} (-x^2-y^2)\,dxdy = -\int_{0}^{2\pi}d\theta\int_{0}^{a} \rho^2\cdot\rho\,d\rho = -\frac{1}{2}\pi a^4
 $$
-
-**评注**：直接算曲线积分也可（参数方程代入），但格林公式一步转化为极坐标二重积分，明显更快。
-
 :::
 
 :::example 例 2 · 反向用格林公式算二重积分
@@ -509,9 +473,6 @@ $$
 $$
 \int_{\overline{OA}} xe^{-y^2}\,dy = \int_{0}^{1} x e^{-x^2}\,dx = \frac{1}{2}(1-e^{-1})
 $$
-
-**评注**：格林公式可以双向使用——二重积分难算时化曲线积分，曲线积分难算时化二重积分。这里构造 $P,Q$ 时让 $\frac{\partial Q}{\partial x}$ 产生被积函数而 $\frac{\partial P}{\partial y}=0$，是一种标准手法。
-
 :::
 
 #### 补线法
@@ -530,9 +491,6 @@ $\int_{L_1} = \int_{-a}^{a} x^2\,dx = \frac{2}{3}a^3$。
 $$
 \int_{L} = \oint_{L+L_1} - \int_{L_1} = -\frac{1}{2}\pi a^2 - \frac{2}{3}a^3
 $$
-
-**评注**：补的线越是简单越好——这里补了 $x$ 轴上的线段，$y=0$ 使 $dy$ 项消失。
-
 :::
 
 #### 挖洞法
@@ -555,9 +513,6 @@ $$
 $$
 I = \frac{1}{\varepsilon^2}\iint_{D_\varepsilon} 2\,d\sigma = \frac{2}{\varepsilon^2}\cdot\pi\cdot\frac{\varepsilon}{2}\cdot\varepsilon = \pi
 $$
-
-**评注**：挖洞的形状应与分母匹配——分母是 $4x^2+y^2$，挖一个同形椭圆使分母在小椭圆上变为常数，即可提到积分号外。这是挖洞法的精髓。
-
 :::
 
 #### 空间闭曲线降维法
@@ -576,9 +531,6 @@ I = \oint_{L} y\,dx + (a-x)\,dy + x\,(-dx) = \oint_{L} (y-x)\,dx + (a-x)\,dy
 $$
 
 格林公式：$I = \iint_{D} [-1 - 1]\,dxdy = -2 \cdot \pi\cdot\frac{a}{\sqrt{2}}\cdot a = -\sqrt{2}\pi a^2$。
-
-**评注**：降维法的关键是消元后重新整理 $dx,dy,dz$ 的关系——这里 $z=a-x \Rightarrow dz=-dx$，代入整理即可。
-
 :::
 
 #### 利用格林公式求面积
@@ -595,9 +547,6 @@ $$
 求椭圆 $x=a\cos\theta,\ y=b\sin\theta$ 的面积。
 
 **解**：$A = \frac{1}{2}\int_{0}^{2\pi} [a\cos\theta\cdot b\cos\theta - b\sin\theta\cdot(-a\sin\theta)]\,d\theta = \frac{1}{2}ab\int_{0}^{2\pi} d\theta = \pi ab$。
-
-**评注**：比二重积分快——不需要画区域、不需要坐标变换，直接参数代入。
-
 :::
 
 ### 平面上曲线积分与路径无关的条件
@@ -628,9 +577,6 @@ $$
 $$
 \int_{0}^{2} 3\,dx + \int_{0}^{1} (4-8y^3)\,dy = 6 + [4y-2y^4]_0^1 = 6+2 = 8
 $$
-
-**评注**：选路径时尽量让一个变量为常数（水平或竖直），使 $dx=0$ 或 $dy=0$ 简化计算。
-
 :::
 
 :::example 例 2 · 由全微分条件确定参数
@@ -639,9 +585,6 @@ $$
 **思路**：全微分 $\Leftrightarrow \frac{\partial P}{\partial y} = \frac{\partial Q}{\partial x}$，由此确定 $k$。
 
 **解**：$P=\frac{x+ky}{(x+y)^2},\ Q=\frac{y}{(x+y)^2}$。令 $\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}$，解得 $k=2$。
-
-**评注**："是某函数的全微分"="是某函数的梯度"=条件 $\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}$——三种说法同一含义。
-
 :::
 
 #### 全微分方程
@@ -662,9 +605,6 @@ $$
 **解（法一 · 凑微分）**：$ye^{y^2}dx + x\,d(ye^{y^2}) = d(xye^{y^2}) = 0 \Rightarrow xye^{y^2}=C$。
 
 **解（法二 · 公式法）**：$u(x,y) = \int_{0}^{x} 0\,dx + \int_{0}^{y} x(e^{y^2}+2y^2e^{y^2})\,dy = xye^{y^2}$。
-
-**评注**：凑微分需要识别 $d(ye^{y^2}) = (1+2y^2)e^{y^2}dy$，公式法更稳健。实际解题推荐先用公式法求出原函数再验证。
-
 :::
 
 ## 对面积的曲面积分
@@ -718,9 +658,6 @@ $$
 $$
 \iint_{\Sigma} = \iint_{D_{xy}} \left(\frac{2}{3}x+\frac{1}{3}y+\frac{1}{3}\right) \cdot \frac{\sqrt{14}}{3}\,dxdy = \cdots = \frac{11\sqrt{14}}{216}
 $$
-
-**评注**：$\sqrt{1+z_x^2+z_y^2}$ 是曲面面积元素对投影区域的放大系数——平面方程越"陡"，放大系数越大。
-
 :::
 
 :::example 例 2 · 四面体整个表面的分片计算
@@ -735,9 +672,6 @@ $\Sigma_4: z=1-x-y$，$z_x=z_y=-1$，$\sqrt{3}$ 为放大系数。
 $$
 \iint_{\Sigma_4} = \iint_{D_{xy}} xy(1-x-y)\sqrt{3}\,dxdy = \sqrt{3}\int_{0}^{1} dx\int_{0}^{1-x} xy(1-x-y)\,dy = \frac{\sqrt{3}}{120}
 $$
-
-**评注**：被积函数含坐标时，坐标面上的积分自动为零——这省去了大量计算。
-
 :::
 
 :::example 例 3 · 球面顶部上的对面积积分
@@ -756,9 +690,6 @@ $$
 $$
 = a\int_{0}^{2\pi}d\theta\int_{0}^{\sqrt{a^2-h^2}} \frac{\rho}{a^2-\rho^2}\,d\rho = 2\pi a\ln\frac{a}{h}
 $$
-
-**评注**：球面部分的投影放大系数 $\frac{a}{z}$——越靠近球顶（$z\approx a$），放大系数越接近 1；越靠近赤道（$z\approx 0$），放大系数越大。
-
 :::
 
 #### 对称性
@@ -791,9 +722,6 @@ $$
 $$
 \text{原式} = \frac{2}{3}\iint_{\Sigma} (x^2+y^2+z^2)\,dS = \frac{2}{3}R^2 \cdot 4\pi R^2 = \frac{8}{3}\pi R^4
 $$
-
-**评注**：球面总面积 $4\pi R^2$ 是常识。对称性 + 球面方程是处理球面积分的标准组合拳。
-
 :::
 
 ## 对坐标的曲面积分
@@ -891,9 +819,6 @@ $$
 **思路**：直接投影到 $xOy$ 面，$z=1-x-y$，上侧取正号。
 
 **解**：$\iint_{\Sigma} x\,dxdy = \iint_{D_{xy}} x\,dxdy = \int_{0}^{1} dx\int_{0}^{1-x} x\,dy = \int_{0}^{1} x(1-x)\,dx = \frac{1}{6}$。
-
-**评注**：第二类曲面积分化为二重积分后，$dS$ 的放大系数 $\sqrt{1+z_x^2+z_y^2}$ 不再出现——因为 $dxdy$ 是投影面积而非真实面积。
-
 :::
 
 :::example 例 2 · 长方体整个表面的分片计算
@@ -908,9 +833,6 @@ $$
 $$
 
 同理得 $y^2 \to ab^2c$，$z^2 \to abc^2$。合计 $=abc(a+b+c)$。
-
-**评注**：规则：哪个面在对应投影面上有投影就算哪个面。前后两面（$x$ 为常数）贡献 $dydz$ 项，左右两面贡献 $dzdx$ 项，上下两面贡献 $dxdy$ 项。
-
 :::
 
 #### 对称性
@@ -937,9 +859,6 @@ $$
 $$
 \iint_{\Sigma} = 2\iint_{D_{xy}} xy\sqrt{1-x^2-y^2}\,dxdy = \frac{2}{15}
 $$
-
-**评注**："偶零奇倍"用于 $dxdy$ 型积分时，需同时考虑被积函数的奇偶性和曲面侧的翻转——初学者建议直接分上下半球算，不容易错。
-
 :::
 
 ### 两类曲面积分之间的联系
@@ -984,9 +903,6 @@ $$
 $$
 \text{原式} = \iint_{\Sigma} [(z^2+x)(-x)-z]\,dxdy = \cdots = 8\pi
 $$
-
-**评注**：转换投影法的关键在于 $\frac{\cos\alpha}{\cos\gamma} = -z_x$（上侧时），统一投影后所有项都是 $dxdy$，可以合并简化。
-
 :::
 
 ## 高斯公式与散度
@@ -1032,9 +948,6 @@ $\Omega$ 关于 $zOx$ 面对称，$y$ 为奇函数 $\Rightarrow \iiint_{\Omega} 
 $$
 \text{原式} = -\iiint_{\Omega} z\,dV = -\bar{z}\cdot V_{\Omega} = -\frac{3}{2}\cdot(\pi\cdot 1^2\cdot 3) = -\frac{9}{2}\pi
 $$
-
-**评注**：形心公式 $\bar{z} = \frac{3}{2}$（圆柱体形心在中心轴上中点高度）配合对称性，三重积分秒算。
-
 :::
 
 :::example 例 2 · 高斯公式配形心公式
@@ -1047,9 +960,6 @@ $$
 $$
 \iint_{\Sigma} = \iiint_{\Omega} 2(x+y+z)\,dV = 2(\bar{x}+\bar{y}+\bar{z})\cdot V = 2\left(\frac{a}{2}+\frac{b}{2}+\frac{c}{2}\right)abc = abc(a+b+c)
 $$
-
-**评注**：高斯公式 + 形心公式一行搞定——而直接分片算需要分别处理六个面。这就是公式的威力。
-
 :::
 
 #### 补面法
@@ -1068,9 +978,6 @@ $\iint_{\Sigma_1} = \iint_{\Sigma_1} z^2\,dxdy = \iint_{D_{xy}} h^2\,dxdy = h^2 
 $$
 \iint_{\Sigma} = \frac{1}{2}\pi h^4 - \pi h^4 = -\frac{1}{2}\pi h^4
 $$
-
-**评注**：补面技巧与格林公式的补线法完全一致。补的面越简单越好——圆盘上法向量与 $z$ 轴平行，$\cos\alpha=\cos\beta=0$，只保留 $R\,dxdy$ 项。
-
 :::
 
 #### 挖洞法
@@ -1093,9 +1000,6 @@ $$
 $$
 = -\frac{1}{\varepsilon^3}\left(-3\cdot\frac{4}{3}\pi\varepsilon^3\right) = 4\pi
 $$
-
-**评注**：分子恰好是 $(x,y,z)$，分母是 $r^3$，在小球面上分母变为常数 $\varepsilon^3$，分子变为线性函数——高斯公式一步得出 $-3V$。挖洞形状选球面是因为分母是 $r^3$（球对称），在小球面上变为常数。
-
 :::
 
 ### 通量与散度
@@ -1186,9 +1090,6 @@ $$
 $$
 \oint_{\Gamma} = \frac{1}{2}+\frac{1}{2}+\frac{1}{2} = \frac{3}{2}
 $$
-
-**评注**：行列式展开技巧：$\begin{vmatrix} \partial_y & \partial_z \\ x & y \end{vmatrix} = \frac{\partial y}{\partial y} - \frac{\partial x}{\partial z} = 1-0 = 1$ 对应 $dydz$ 的系数。
-
 :::
 
 :::example 例 2 · 平面截立方体所得截痕
@@ -1205,9 +1106,6 @@ $$
 展开得 $-\frac{4}{\sqrt{3}}\iint_{\Sigma}(x+y+z)\,dS = -\frac{4}{\sqrt{3}}\cdot\frac{3}{2}\iint_{\Sigma} dS = -2\sqrt{3}\iint_{\Sigma} dS$。
 
 化为 $xOy$ 面投影：$=-2\sqrt{3}\iint_{D_{xy}} \frac{1}{\cos\gamma}\,dxdy = -6\iint_{D_{xy}} dxdy$。投影区域面积 $=\frac{3}{4}$，结果 $=-\frac{9}{2}$。
-
-**评注**：截痕在立方体表面上，实际投影区域需考虑立方体范围。$x+y+z=\frac{3}{2}$ 在 $xOy$ 面上的投影为 $x+y\le\frac{3}{2}$（在第一卦限），但受立方体约束 $x,y\le 1$，实际面积为 $\frac{3}{4}$。
-
 :::
 
 #### 环流量
@@ -1230,9 +1128,6 @@ $$
 $$
 \oint_{\Gamma} = \int_{0}^{2\pi} [(4\cos^2\theta-2\sin\theta)(-2\sin\theta) + 8\cdot(2\cos\theta) + 4\cos^2\theta\cdot 0]\,d\theta = 4\pi
 $$
-
-**评注**：环流量 = $\oint \overrightarrow{A}\cdot d\overrightarrow{r}$。当 $\Gamma$ 在一个水平平面上时，$dz=0$ 简化计算。
-
 :::
 
 #### 旋度
