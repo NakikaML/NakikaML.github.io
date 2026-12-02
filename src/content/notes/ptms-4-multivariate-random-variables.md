@@ -861,7 +861,7 @@ $$
 
 （5）当 $0 < x < y$ 时 $f_X(x)f_Y(y) = 2e^{-2x}\cdot 2e^{-y}(1 - e^{-y}) \ne 2e^{-(x + y)} = f(x, y)$，故 $X$ 与 $Y$ **不独立**。
 
-![例 4 的密度非零区域：0 < x < y 上的条形区域](/notes-assets/ptms4-05-continuous-example-4.svg)
+![例 4：斜线是密度非零区域 0 < x < y，红色是第 (2) 问要算的区域 X < 1/2 且 X + Y > 1](/notes-assets/ptms4-05-continuous-example-4.svg)
 :::
 
 > 其余 $10$ 道同类例题（由分布函数求密度、$kxy$ 三角形定常数与边缘、条件密度反求联合、二次方程实根、$3e^{-(x+3y)}$ 填空、密度判定选择、$ce^{-(2x+4y)}$、圆盘均匀、$\frac{1}{4\sqrt{xy}}$、$k(1-x)y$）见 概率论与数理统计-4 习题（含解答），需要练手时去那里取。
@@ -1181,7 +1181,7 @@ f_Z(z) = \int_{-\infty}^{+\infty}f(x, z - 2x)\,dx = \begin{cases}
 $$
 两法结果一致 ✓
 
-![例 1 的积分区域：求 Z = 2X + Y 的分布时按 z 分档](/notes-assets/ptms4-07-function-example-1.svg)
+![例 1：三条 y = z − 2x 对应 ①②③ 三种截法，红色 D_z 是 0 < z < 2 时的积分区域](/notes-assets/ptms4-07-function-example-1.svg)
 :::
 
 :::example 例 2 · Z = Y/X · 两个独立指数变量之商
@@ -1232,7 +1232,7 @@ $$
 f_Z(z) = \begin{cases}\dfrac14\ln\dfrac{4}{z}, & 0 < z < 4 \\[8pt] 0, & \text{其他}\end{cases}
 $$
 
-![例 3 的积分区域：求 Z = XY 的分布时的换元区域](/notes-assets/ptms4-09-function-example-3.svg)
+![例 3：双曲线族 xy = z 随 z 增大外移，积分下限 x = z/2 也随之右移](/notes-assets/ptms4-09-function-example-3.svg)
 :::
 
 > 本例型另有 $1$ 道例题（$Z = X^2 + Y^2$，圆盘型区域用极坐标）见 概率论与数理统计-4 习题（含解答），需要练手时去那里取。
