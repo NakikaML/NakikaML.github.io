@@ -1,13 +1,13 @@
 ---
-title: 计算机系统基础与组成原理-1 计算机系统概述
+title: 计算机系统与组成-1 计算机系统概述
 description: 计算机的发展历程、冯·诺依曼结构与存储程序、一条指令的完整执行过程、程序从源码到运行的链条、层次结构与 ISA、性能指标与 Amdahl 定律。
 category: 计算机科学
 subject: 计算机科学
-subfield: 计算机系统基础与组成原理
+subfield: 计算机系统与组成
 topic: 计算机系统概述
 difficulty: 基础
 date: "2026-10-20"
-tags: [计算机系统, 冯·诺依曼, 存储程序, ISA, 哈佛结构, 性能评价, Amdahl定律, "408"]
+tags: [计算机系统与组成, 系统概述, "408"]
 draft: false
 featured: false
 ---

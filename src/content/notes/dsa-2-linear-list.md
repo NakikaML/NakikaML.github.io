@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 线性表
 difficulty: 基础
 date: "2026-09-28"
-tags: [数据结构与算法, 线性表, 顺序表, 单链表, 双链表, 循环链表, 静态链表]
+tags: [数据结构与算法, 线性结构, "408"]
 draft: false
 featured: false
 ---

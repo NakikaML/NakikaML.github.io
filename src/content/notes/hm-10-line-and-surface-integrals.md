@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 曲线积分与曲面积分
 difficulty: 中等
 date: "2026-11-10"
-tags: [高等数学, 曲线积分, 曲面积分, 格林公式, 高斯公式, 斯托克斯公式, 散度与旋度]
+tags: [高等数学, 积分学]
 draft: false
 featured: false
 ---

@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 数据结构与算法概论
 difficulty: 基础
 date: "2026-09-28"
-tags: [数据结构与算法, 复杂度分析, 抽象数据类型, 时间复杂度, 空间复杂度, 大O表示法]
+tags: [数据结构与算法, 复杂度与抽象数据类型, "408"]
 draft: false
 featured: false
 ---

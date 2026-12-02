@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++ STL
 difficulty: 中等
 date: "2026-10-04"
-tags: [C++, STL, 容器, 迭代器, vector, map, 泛型算法]
+tags: [C++程序设计基础, 泛型编程]
 draft: false
 featured: false
 ---

@@ -8,7 +8,7 @@ topic: 物理层
 difficulty: 基础
 date: "2026-10-09"
 updated: "2026-11-08"
-tags: [计算机网络, 物理层, 通信基础, 编码与调制, 传输介质, 双绞线, 多路复用, 物理层设备]
+tags: [计算机网络, 物理层, "408"]
 draft: false
 featured: false
 ---

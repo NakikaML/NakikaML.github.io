@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 导数与微分
 difficulty: 基础
 date: "2026-10-20"
-tags: [高等数学, 导数, 微分, 求导法则, 链式法则, 高阶导数, 隐函数求导, 参数方程求导]
+tags: [高等数学, 微分学]
 draft: false
 featured: false
 ---

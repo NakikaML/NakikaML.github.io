@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 重积分
 difficulty: 基础
 date: "2026-11-09"
-tags: [高等数学, 二重积分, 三重积分, 极坐标, 柱面坐标, 球面坐标, 雅可比行列式, 轮换对称性]
+tags: [高等数学, 积分学]
 draft: false
 featured: false
 ---

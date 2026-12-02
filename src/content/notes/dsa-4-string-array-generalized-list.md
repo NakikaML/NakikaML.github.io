@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 串、数组和广义表
 difficulty: 中等
 date: "2026-09-29"
-tags: [数据结构与算法, 串与数组, KMP, 矩阵压缩存储, 广义表]
+tags: [数据结构与算法, 线性结构, "408"]
 draft: false
 featured: false
 ---

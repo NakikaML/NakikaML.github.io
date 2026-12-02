@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++结构体
 difficulty: 基础
 date: "2026-10-02"
-tags: [C++, 结构体, 自定义类型, 结构体数组, 结构体指针, 值传递与地址传递, 排序]
+tags: [C++程序设计基础, 结构体与类]
 draft: false
 featured: false
 ---

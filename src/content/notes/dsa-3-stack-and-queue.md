@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 栈和队列
 difficulty: 基础
 date: "2026-09-28"
-tags: [数据结构与算法, 栈, 队列, 循环队列, 单调栈, 单调队列, 卡特兰数, 表达式求值]
+tags: [数据结构与算法, 线性结构, "408"]
 draft: false
 featured: false
 ---

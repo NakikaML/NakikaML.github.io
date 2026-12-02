@@ -7,7 +7,7 @@ subfield: 算法竞赛
 topic: 树的重链剖分
 difficulty: 困难
 date: "2026-11-01"
-tags: [算法竞赛, 树, 树链剖分, 重链剖分, HLD, 线段树, LCA]
+tags: [算法竞赛, 树与树上算法, 高级数据结构]
 problems:
   - luogu P3384 重链剖分 | 路径加/和 + 子树加/和（模板） | ★★★
   - luogu P3178 树上操作 | 子树加 + 路径和 | ★★

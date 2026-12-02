@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 定积分
 difficulty: 基础
 date: "2026-11-07"
-tags: [高等数学, 定积分, 牛顿-莱布尼茨公式, 变限积分, 换元法, 分部积分, 反常积分, 微元法]
+tags: [高等数学, 积分学]
 draft: false
 featured: false
 ---

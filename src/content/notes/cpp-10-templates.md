@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++模板
 difficulty: 中等
 date: "2026-10-04"
-tags: [C++, 模板, 泛型编程, 函数模板, 类模板, 模板具体化, 分文件编写]
+tags: [C++程序设计基础, 泛型编程]
 draft: false
 featured: false
 ---

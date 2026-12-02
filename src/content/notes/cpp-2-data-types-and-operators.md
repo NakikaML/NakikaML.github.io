@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++数据类型与运算符
 difficulty: 基础
 date: "2026-10-01"
-tags: [C++, 数据类型, 运算符, 位运算, 补码, 输入输出, 类型转换]
+tags: [C++程序设计基础, 编程语言语法基础]
 draft: false
 featured: false
 ---

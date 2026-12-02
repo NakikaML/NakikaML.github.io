@@ -7,7 +7,7 @@ subfield: 计算机网络
 topic: 数据链路层
 difficulty: 中等
 date: "2026-12-02"
-tags: [计算机网络, 数据链路层, 封装成帧, 差错控制, 可靠传输, 流量控制, 滑动窗口协议, CRC, 海明码, HDLC, MAC地址]
+tags: [计算机网络, 数据链路层, 可靠传输, "408"]
 draft: false
 featured: false
 ---

@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 查找
 difficulty: 中等
 date: "2026-09-30"
-tags: [数据结构与算法, 查找, 平衡二叉树, 红黑树, B树, 散列表]
+tags: [数据结构与算法, 查找, "408"]
 draft: false
 featured: false
 ---

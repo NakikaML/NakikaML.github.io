@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 向量代数与空间解析几何
 difficulty: 基础
 date: "2026-11-08"
-tags: [高等数学, 向量代数, 数量积与向量积, 混合积, 平面方程, 空间直线, 二次曲面, 截痕法]
+tags: [高等数学, 空间解析几何]
 draft: false
 featured: false
 ---

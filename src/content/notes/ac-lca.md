@@ -7,7 +7,7 @@ subfield: 算法竞赛
 topic: 最近公共祖先 LCA
 difficulty: 中等
 date: "2026-11-01"
-tags: [算法竞赛, 树, LCA, 倍增, 树上差分, 最近公共祖先]
+tags: [算法竞赛, 树与树上算法]
 problems:
   - luogu P3379 最近公共祖先 | LCA 模板（倍增） | ★★
   - luogu P3258 松鼠的新家 | 树上点差分 + 中转站去重 | ★★★

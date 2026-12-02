@@ -7,7 +7,7 @@ subfield: 算法竞赛
 topic: 树的直径与重心
 difficulty: 中等
 date: "2026-11-01"
-tags: [算法竞赛, 树, 直径, 重心, 两次DFS, 树形DP, 换根]
+tags: [算法竞赛, 树与树上算法]
 problems:
   - luogu P1099 树网的核 | 直径 + 单调队列（NOIP 2007） | ★★★
   - luogu P4408 逃离 | 直径端点 + 枚举第三个点 | ★★

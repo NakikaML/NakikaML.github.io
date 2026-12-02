@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 函数与极限
 difficulty: 基础
 date: "2026-10-17"
-tags: [高等数学, 函数, 极限, 收敛数列, 夹逼准则, 等价无穷小, 间断点, 介值定理]
+tags: [高等数学, 极限与连续]
 draft: false
 featured: false
 ---

@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++流程控制
 difficulty: 基础
 date: "2026-10-01"
-tags: [C++, 流程控制, 选择结构, 循环结构, 跳转语句, switch, 随机数]
+tags: [C++程序设计基础, 编程语言语法基础]
 draft: false
 featured: false
 ---

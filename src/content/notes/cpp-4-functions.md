@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++函数
 difficulty: 基础
 date: "2026-10-01"
-tags: [C++, 函数, 参数传递, 引用, 函数重载, 递归, 作用域]
+tags: [C++程序设计基础, 函数与作用域]
 draft: false
 featured: false
 ---

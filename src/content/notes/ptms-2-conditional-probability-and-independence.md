@@ -7,7 +7,7 @@ subfield: 概率论与数理统计
 topic: 条件概率与事件的独立性
 difficulty: 基础
 date: "2026-11-30"
-tags: [概率论与数理统计, 条件概率, 乘法公式, 独立性, 全概率公式, 贝叶斯公式, 抽签原理]
+tags: [概率论与数理统计, 概率基础]
 draft: false
 featured: false
 ---

@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++面向对象
 difficulty: 中等
 date: "2026-10-03"
-tags: [C++, 面向对象, 封装, 构造与析构, 运算符重载, 继承, 多态]
+tags: [C++程序设计基础, 结构体与类]
 draft: false
 featured: false
 ---

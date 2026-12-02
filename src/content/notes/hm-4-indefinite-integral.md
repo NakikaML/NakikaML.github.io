@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 不定积分
 difficulty: 基础
 date: "2026-10-25"
-tags: [高等数学, 不定积分, 原函数, 换元积分法, 凑微分, 分部积分法, 有理函数积分, 三角换元]
+tags: [高等数学, 积分学]
 draft: false
 featured: false
 ---

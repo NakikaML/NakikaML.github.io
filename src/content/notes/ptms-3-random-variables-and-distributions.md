@@ -7,7 +7,7 @@ subfield: 概率论与数理统计
 topic: 随机变量及其分布
 difficulty: 中等
 date: "2026-12-01"
-tags: [概率论与数理统计, 随机变量, 分布函数, 概率密度, 二项分布, 泊松分布, 正态分布, 随机变量函数]
+tags: [概率论与数理统计, 随机变量与分布]
 draft: false
 featured: false
 ---

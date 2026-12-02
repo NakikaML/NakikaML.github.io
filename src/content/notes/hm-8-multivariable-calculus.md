@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 多元函数微分学
 difficulty: 基础
 date: "2026-11-08"
-tags: [高等数学, 二重极限, 偏导数, 全微分, 方向导数, 梯度, 多元函数极值, 拉格朗日乘数法]
+tags: [高等数学, 微分学]
 draft: false
 featured: false
 ---

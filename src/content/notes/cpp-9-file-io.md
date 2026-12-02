@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++文件操作
 difficulty: 基础
 date: "2026-10-03"
-tags: [C++, 文件操作, fstream, 文本文件, 二进制文件, 重定向, freopen]
+tags: [C++程序设计基础, 文件与IO]
 draft: false
 featured: false
 ---

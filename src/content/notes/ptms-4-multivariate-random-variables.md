@@ -7,7 +7,7 @@ subfield: 概率论与数理统计
 topic: 二维随机变量及其分布
 difficulty: 中等
 date: "2026-12-02"
-tags: [概率论与数理统计, 二维随机变量, 联合分布, 边缘分布, 条件分布, 独立性, 卷积公式]
+tags: [概率论与数理统计, 随机变量与分布]
 draft: false
 featured: false
 ---

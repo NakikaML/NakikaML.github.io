@@ -7,7 +7,7 @@ subfield: 数据结构与算法
 topic: 排序
 difficulty: 困难
 date: "2026-09-30"
-tags: [数据结构与算法, 排序, 堆排序, 快速排序, 归并排序, 外部排序]
+tags: [数据结构与算法, 排序, "408"]
 draft: false
 featured: false
 ---

@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 微分方程
 difficulty: 基础
 date: "2026-11-08"
-tags: [高等数学, 微分方程, 可分离变量, 齐次方程, 常数变易法, 特征方程, 待定系数法]
+tags: [高等数学, 微分方程]
 draft: false
 featured: false
 ---

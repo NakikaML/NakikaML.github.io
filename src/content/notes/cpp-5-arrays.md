@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++数组
 difficulty: 基础
 date: "2026-10-02"
-tags: [C++, 数组, 二维数组, 数组名, 二分查找, 冒泡排序, 数组作函数参数]
+tags: [C++程序设计基础, 数组与指针]
 draft: false
 featured: false
 ---

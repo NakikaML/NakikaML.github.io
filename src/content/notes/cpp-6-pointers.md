@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: C++指针
 difficulty: 困难
 date: "2026-10-02"
-tags: [C++, 指针, 内存分区, 动态内存, 野指针, const指针, 函数指针]
+tags: [C++程序设计基础, 数组与指针]
 draft: false
 featured: false
 ---

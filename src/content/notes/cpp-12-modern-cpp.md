@@ -7,7 +7,7 @@ subfield: C++程序设计基础
 topic: 现代C++新特性
 difficulty: 基础
 date: "2026-10-05"
-tags: [C++, 现代C++, auto, 智能指针, nullptr, 范围for, override]
+tags: [C++程序设计基础, 数组与指针, 结构体与类]
 draft: false
 featured: false
 ---

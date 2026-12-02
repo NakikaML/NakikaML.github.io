@@ -7,7 +7,7 @@ subfield: 概率论与数理统计
 topic: 随机事件与概率
 difficulty: 基础
 date: "2026-11-21"
-tags: [概率论与数理统计, 随机事件, 样本空间, 集合运算, 古典概型, 几何概型, 公理化定义, 加法公式]
+tags: [概率论与数理统计, 概率基础]
 draft: false
 featured: false
 ---

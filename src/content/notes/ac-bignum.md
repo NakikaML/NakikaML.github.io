@@ -7,7 +7,7 @@ subfield: 算法竞赛
 topic: 高精度四则运算
 difficulty: 基础
 date: "2026-11-01"
-tags: [算法竞赛, 高精度, 大整数, 数组模拟, 竖式运算, 进位与借位, 前导零]
+tags: [算法竞赛, 高精度]
 problems:
   - luogu P1601 A+B Problem | 高精度加法模板 | ★
   - leetcode 66:plus-one 加一 | 数组形式的整数加一（最简加法） | ★

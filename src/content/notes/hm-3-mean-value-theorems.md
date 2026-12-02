@@ -7,7 +7,7 @@ subfield: 高等数学
 topic: 微分中值定理与导数的应用
 difficulty: 基础
 date: "2026-10-24"
-tags: [高等数学, 微分中值定理, 罗尔定理, 拉格朗日中值定理, 洛必达法则, 泰勒公式, 麦克劳林公式, 渐近线]
+tags: [高等数学, 微分学]
 draft: false
 featured: false
 ---
