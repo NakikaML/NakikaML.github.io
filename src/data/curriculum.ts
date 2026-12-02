@@ -256,9 +256,12 @@ export const courses: Course[] = [
       { id: 'cn-1-network-overview' },
       { id: 'cn-2-physical-layer', prereq: ['cn-1-network-overview'] },
       { id: 'cn-3-data-link-layer', prereq: ['cn-2-physical-layer'] },
-      { id: 'cn-4-network-layer', prereq: ['cn-3-data-link-layer'] },
-      { id: 'cn-5-transport-layer', prereq: ['cn-4-network-layer'] },
-      { id: 'cn-6-application-layer', prereq: ['cn-5-transport-layer'] },
+      // 章号跟作者知识库的 CN 编号对齐：学校把「局域网与广域网」单设为一个教学单元，
+      // 所以它是 CN-4，网络层／运输层／应用层随之顺延为 CN-5／6／7（见 CN-3 原附录 B v1.5 的拆篇记录）。
+      { id: 'cn-4-lan-wan', prereq: ['cn-3-data-link-layer'] },
+      { id: 'cn-5-network-layer', prereq: ['cn-4-lan-wan'] },
+      { id: 'cn-6-transport-layer', prereq: ['cn-5-network-layer'] },
+      { id: 'cn-7-application-layer', prereq: ['cn-6-transport-layer'] },
     ],
   },
 
@@ -478,9 +481,10 @@ export const draftTitles: Record<string, string> = {
   'cpp-11-stl': 'C++程序设计基础-11 STL标准模板库',
   'cpp-12-modern-cpp': 'C++程序设计基础-12 现代C++',
   'cn-3-data-link-layer': '计算机网络-3 数据链路层',
-  'cn-4-network-layer': '计算机网络-4 网络层',
-  'cn-5-transport-layer': '计算机网络-5 运输层',
-  'cn-6-application-layer': '计算机网络-6 应用层',
+  'cn-4-lan-wan': '计算机网络-4 局域网与广域网',
+  'cn-5-network-layer': '计算机网络-5 网络层',
+  'cn-6-transport-layer': '计算机网络-6 运输层',
+  'cn-7-application-layer': '计算机网络-7 应用层',
 
   // 高等数学 11 章：目前全部是 `draft: true`（等作者审阅后转正）。
   // 留着这些兜底标题，构建出来的线上图谱/页尾也能把整条路线画完、显示成灰色的「待发布」；
