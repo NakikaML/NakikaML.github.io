@@ -434,12 +434,15 @@ export const courses: Course[] = [
     /**
      * 章序是作者 2026-11 定下的九章规划（前七章是概率论，八、九章是数理统计）：
      *   1 随机事件与概率 → 2 条件概率与事件的独立性 → 3 随机变量及其分布 →
-     *   4 多维随机变量及其分布 → 5 随机变量的数字特征 →
+     *   4 二维随机变量及其分布 → 5 随机变量的数字特征 →
      *   6 数理统计 → 7 点估计 → 8 区间估计 → 9 假设检验
      *
-     * 目前只有第 1 章写成了笔记，而且是 `draft: true`（等作者审阅后转正式稿）；
-     * 其余八章先挂在这里，路线页上它们是灰色的「待发布」，也省得以后忘登记。
+     * 进度（2026-12）：第 1 章已上线；第 2、3、4 章已写成笔记、是 `draft: true`（等作者审阅后转正）；
+     * 第 5~9 章还没开始写，先挂在这里，路线页上显示成灰色的「待发布」，也省得以后忘登记。
      * 章名从 `draftTitles` 取（标题里的 `-N` 就是章号，路线与页尾都按它排序）。
+     *
+     * 第 4 章的 id 仍是 `ptms-4-multivariate-random-variables`（历史命名），
+     * 但笔记内容与标题只讲二维，别按 id 去猜标题。
      *
      * 章与章之间的先修（prereq）暂时没写：按章号排已经表达了先后，
      * 等各章真的写出来、知道哪一章要回头看哪一节时再补，比现在猜要准。
@@ -494,13 +497,14 @@ export const draftTitles: Record<string, string> = {
   'hm-10-line-and-surface-integrals': '高等数学-10 曲线积分与曲面积分',
   'hm-11-infinite-series': '高等数学-11 无穷级数',
 
-  // 概率论与数理统计 9 章（作者 2026-11 的规划）：只有第 1 章写成了笔记且是 `draft: true`，
-  // 其余八章还没开始写。留全这九条兜底标题，学习路线页就能把整条线一次画完、
+  // 概率论与数理统计 9 章（作者 2026-11 的规划）：第 1 章已上线，第 2~4 章是草稿，
+  // 第 5~9 章还没开始写。留全这九条兜底标题，学习路线页就能把整条线一次画完、
   // 未写的显示成灰色的「待发布」；哪一章上线后会自动改用 frontmatter 的真实标题。
   'ptms-1-random-events-and-probability': '概率论与数理统计-1 随机事件与概率',
   'ptms-2-conditional-probability-and-independence': '概率论与数理统计-2 条件概率与事件的独立性',
   'ptms-3-random-variables-and-distributions': '概率论与数理统计-3 随机变量及其分布',
-  'ptms-4-multivariate-random-variables': '概率论与数理统计-4 多维随机变量及其分布',
+  // 第 4 章的笔记 id 沿用 multivar，但实际内容（也就是标题）只讲二维
+  'ptms-4-multivariate-random-variables': '概率论与数理统计-4 二维随机变量及其分布',
   'ptms-5-numerical-characteristics': '概率论与数理统计-5 随机变量的数字特征',
   'ptms-6-mathematical-statistics': '概率论与数理统计-6 数理统计',
   'ptms-7-point-estimation': '概率论与数理统计-7 点估计',

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" role="img" aria-label="分布函数的图像：单调不减、右连续；跳跃处实心点在上、空心点在下，跳跃的高度就是该点取值的概率">
+  <title>分布函数的图像：单调不减、右连续；跳跃处实心点在上、空心点在下，跳跃的高度就是该点取值的概率</title>
+  <style>svg { font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  svg .grid line, svg .grid ellipse { stroke: var(--plot-grid, #e2d7c7); stroke-width: 1; fill: none; }
+  svg .axis line { stroke: var(--plot-axis, #9a8d7d); stroke-width: 1.2; }
+  svg .asym line { stroke: var(--plot-asym, #c2ac92); stroke-width: 1; stroke-dasharray: 5 5; }
+  svg .curve { fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  svg .guide line { stroke: var(--plot-axis, #9a8d7d); stroke-width: 1; stroke-dasharray: none; }
+  svg .guide-label { font-size: 11px; fill: var(--plot-muted, #6c6255); }
+  svg .tick { font-size: 11px; fill: var(--plot-muted, #6c6255); }
+  svg .tick--mark { font-size: 12px; font-style: italic; font-weight: 600; fill: var(--plot-ink, #241d17); }
+  svg .axisname { font-size: 12px; font-style: italic; fill: var(--plot-ink, #241d17); }
+  svg .legend { font-size: 12px; fill: var(--plot-ink, #241d17); }
+  svg .figname { font-size: 13px; font-weight: 600; }
+  svg .note { font-size: 12px; fill: var(--plot-muted, #6c6255); }
+  svg .note[data-color="accent"] { fill: var(--plot-c1, #d78b34); }
+  svg .note[data-color="red"] { fill: var(--plot-c2, #c9402e); }
+  svg .note[data-color="green"] { fill: var(--plot-c3, #4f9a76); }
+  svg .note[data-color="ink"] { fill: var(--plot-ink, #241d17); }</style>
+  <defs><clipPath id="clip-ptms3-01-distribution-function"><rect x="46" y="34" width="590" height="290" rx="6"/></clipPath></defs>
+  <rect x="46" y="34" width="590" height="290" fill="none" rx="6"/>
+  <g class="grid" clip-path="url(#clip-ptms3-01-distribution-function)"><line x1="95.17" y1="34" x2="95.17" y2="324"/><line x1="259.06" y1="34" x2="259.06" y2="324"/><line x1="422.94" y1="34" x2="422.94" y2="324"/><line x1="586.83" y1="34" x2="586.83" y2="324"/><line x1="46" y1="301.34" x2="636" y2="301.34"/><line x1="46" y1="188.06" x2="636" y2="188.06"/><line x1="46" y1="74.78" x2="636" y2="74.78"/></g>
+  <g class="asym" clip-path="url(#clip-ptms3-01-distribution-function)"><line x1="390.17" y1="34" x2="390.17" y2="324"/><line x1="521.28" y1="34" x2="521.28" y2="324"/></g>
+  <g class="guide" clip-path="url(#clip-ptms3-01-distribution-function)"><line x1="46" y1="74.78" x2="636" y2="74.78"/></g>
+  <g class="axis"><line x1="40" y1="301.34" x2="644" y2="301.34"/><line x1="259.06" y1="328" x2="259.06" y2="26"/><line x1="95.17" y1="301.34" x2="95.17" y2="305.34"/><line x1="422.94" y1="301.34" x2="422.94" y2="305.34"/><line x1="586.83" y1="301.34" x2="586.83" y2="305.34"/><line x1="259.06" y1="188.06" x2="255.06" y2="188.06"/><line x1="259.06" y1="74.78" x2="255.06" y2="74.78"/></g>
+  <g clip-path="url(#clip-ptms3-01-distribution-function)"><path d="M46 301.3 L209.9 301.3" class="curve" stroke="var(--plot-c1, #d78b34)"/><path d="M209.9 301.3 L225.5 285.6 L242.5 272.1 L261 260.8 L281.2 251.4 L303.6 243.9 L328.6 237.8 L357.1 233.2 L390.2 229.8" class="curve" stroke="var(--plot-c1, #d78b34)"/><path d="M390.2 176.7 L521.3 176.7" class="curve" stroke="var(--plot-c1, #d78b34)"/><path d="M521.3 138.2 L530.7 124 L541 112.2 L552.3 102.4 L564.9 94.4 L578.9 88.3 L595 83.5 L613.6 80.1 L636 77.7" class="curve" stroke="var(--plot-c1, #d78b34)"/></g>
+  <g><text class="tick" x="95.17" y="316.34" text-anchor="middle">-2</text><text class="tick" x="422.94" y="316.34" text-anchor="middle">2</text><text class="tick" x="586.83" y="316.34" text-anchor="middle">4</text><text class="tick" x="250.06" y="313.34" text-anchor="end">0</text><text class="tick" x="251.06" y="192.06" text-anchor="end">0.5</text><text class="tick" x="251.06" y="78.78" text-anchor="end">1</text><text class="tick tick--mark" x="209.89" y="328.34" text-anchor="middle">x<tspan baseline-shift="sub" font-size="0.72em">1</tspan></text><text class="tick tick--mark" x="390.17" y="328.34" text-anchor="middle">x<tspan baseline-shift="sub" font-size="0.72em">2</tspan></text><text class="tick tick--mark" x="521.28" y="328.34" text-anchor="middle">x<tspan baseline-shift="sub" font-size="0.72em">3</tspan></text><text class="axisname" x="642" y="294.34">x</text><text class="axisname" x="266.06" y="30">y</text><text class="guide-label" x="632" y="69.78" text-anchor="end">1</text></g>
+  <g><circle cx="390.17" cy="229.82" r="3" fill="none" stroke="var(--plot-c1, #d78b34)" stroke-width="1.6"/><circle cx="390.17" cy="176.73" r="3" fill="var(--plot-c1, #d78b34)" stroke="var(--plot-c1, #d78b34)" stroke-width="1.6"/><circle cx="521.28" cy="176.73" r="3" fill="none" stroke="var(--plot-c1, #d78b34)" stroke-width="1.6"/><circle cx="521.28" cy="138.22" r="3" fill="var(--plot-c1, #d78b34)" stroke="var(--plot-c1, #d78b34)" stroke-width="1.6"/></g>
+  <g><text class="note" data-color="ink" x="623.71" y="151.81" text-anchor="end">F(x)</text></g>
+  <g></g>
+  <g></g>
+</svg>

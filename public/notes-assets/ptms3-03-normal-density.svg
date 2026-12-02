@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" width="620" height="340" role="img" aria-label="正态分布的概率密度函数：钟形曲线，在 μ 处取最大值，σ 决定胖瘦，两个拐点在 μ ± σ">
+  <title>正态分布的概率密度函数：钟形曲线，在 μ 处取最大值，σ 决定胖瘦，两个拐点在 μ ± σ</title>
+  <style>svg { font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  svg .grid line, svg .grid ellipse { stroke: var(--plot-grid, #e2d7c7); stroke-width: 1; fill: none; }
+  svg .axis line { stroke: var(--plot-axis, #9a8d7d); stroke-width: 1.2; }
+  svg .asym line { stroke: var(--plot-asym, #c2ac92); stroke-width: 1; stroke-dasharray: 5 5; }
+  svg .curve { fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  svg .tick { font-size: 11px; fill: var(--plot-muted, #6c6255); }
+  svg .tick--mark { font-size: 12px; font-style: italic; font-weight: 600; fill: var(--plot-ink, #241d17); }
+  svg .axisname { font-size: 12px; font-style: italic; fill: var(--plot-ink, #241d17); }
+  svg .legend { font-size: 12px; fill: var(--plot-ink, #241d17); }
+  svg .figname { font-size: 13px; font-weight: 600; }
+  svg .note { font-size: 12px; fill: var(--plot-muted, #6c6255); }
+  svg .note[data-color="accent"] { fill: var(--plot-c1, #d78b34); }
+  svg .note[data-color="red"] { fill: var(--plot-c2, #c9402e); }
+  svg .note[data-color="green"] { fill: var(--plot-c3, #4f9a76); }
+  svg .note[data-color="ink"] { fill: var(--plot-ink, #241d17); }</style>
+  <defs><clipPath id="clip-ptms3-03-normal-density"><rect x="46" y="34" width="550" height="270" rx="6"/></clipPath></defs>
+  <rect x="46" y="34" width="550" height="270" fill="none" rx="6"/>
+  <g class="grid" clip-path="url(#clip-ptms3-03-normal-density)"><line x1="59.1" y1="34" x2="59.1" y2="304"/><line x1="190.05" y1="34" x2="190.05" y2="304"/><line x1="321" y1="34" x2="321" y2="304"/><line x1="451.95" y1="34" x2="451.95" y2="304"/><line x1="582.9" y1="34" x2="582.9" y2="304"/><line x1="46" y1="282.4" x2="596" y2="282.4"/><line x1="46" y1="174.4" x2="596" y2="174.4"/><line x1="46" y1="66.4" x2="596" y2="66.4"/></g>
+  <g class="asym" clip-path="url(#clip-ptms3-03-normal-density)"></g>
+  <g class="axis"><line x1="40" y1="282.4" x2="604" y2="282.4"/><line x1="321" y1="308" x2="321" y2="26"/><line x1="59.1" y1="282.4" x2="59.1" y2="286.4"/><line x1="190.05" y1="282.4" x2="190.05" y2="286.4"/><line x1="451.95" y1="282.4" x2="451.95" y2="286.4"/><line x1="582.9" y1="282.4" x2="582.9" y2="286.4"/><line x1="321" y1="174.4" x2="317" y2="174.4"/><line x1="321" y1="66.4" x2="317" y2="66.4"/></g>
+  <g clip-path="url(#clip-ptms3-03-normal-density)"><path d="M46 282.4 L104.2 281.5 L122.1 280.3 L137 278.2 L150.7 275.1 L162.9 270.7 L174.1 265 L184.6 257.8 L194.3 249.3 L203.7 239.1 L213.1 227 L222.5 213 L239.2 183.7 L274 115.9 L282.3 101.5 L289.8 90 L298.1 79.8 L305.9 72.6 L313.4 68.4 L317.3 67.3 L321 67 L324.7 67.3 L328.6 68.4 L336.1 72.6 L343.9 79.8 L352.2 90 L359.7 101.5 L368 115.9 L402.8 183.7 L419.5 213 L428.9 227 L438.3 239.1 L447.7 249.3 L457.4 257.8 L467.9 265 L479.1 270.7 L491.3 275.1 L505 278.2 L519.9 280.3 L537.8 281.5 L596 282.4" class="curve" stroke="var(--plot-c1, #d78b34)"/></g>
+  <g><text class="tick" x="59.1" y="297.4" text-anchor="middle">-4</text><text class="tick" x="190.05" y="297.4" text-anchor="middle">-2</text><text class="tick" x="451.95" y="297.4" text-anchor="middle">2</text><text class="tick" x="582.9" y="297.4" text-anchor="middle">4</text><text class="tick" x="312" y="294.4" text-anchor="end">0</text><text class="tick" x="313" y="178.4" text-anchor="end">0.2</text><text class="tick" x="313" y="70.4" text-anchor="end">0.4</text><text class="tick tick--mark" x="255.52" y="309.4" text-anchor="middle">μ−σ</text><text class="tick tick--mark" x="321" y="309.4" text-anchor="middle">μ</text><text class="tick tick--mark" x="386.48" y="309.4" text-anchor="middle">μ+σ</text><text class="axisname" x="602" y="275.4">x</text><text class="axisname" x="328" y="30">y</text></g>
+  <g></g>
+  <g><text class="note" data-color="ink" x="396.3" y="120.4" text-anchor="start">拐点在 μ ± σ</text><text class="note" data-color="muted" x="55.82" y="77.2" text-anchor="start">σ 越大越扁越胖，σ 越小越瘦越尖</text></g>
+  <g></g>
+  <g></g>
+</svg>
