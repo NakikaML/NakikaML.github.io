@@ -4949,6 +4949,75 @@ export const FIGURES = [
       { x: 0.05, y: 2.16, text: 'z 越大，曲线越往外、z/2 越靠右', anchor: 'start', color: 'muted' },
     ],
   },
+
+  // ================================================================ 概率论与数理统计 第 5 章
+  // 两张都是「xy 平面上的区域」：尖角区域与抛物线夹层，交给脚本画交点才准。
+  {
+    id: 'ptms5-01-continuous-example-4',
+    alt: '例 4 的密度非零区域：x > 1 时夹在双曲线 y = 1/x 与直线 y = x 之间的尖角区域',
+    width: 500,
+    height: 500,
+    x: [-0.4, 3.2],
+    y: [-0.4, 3.2],
+    fills: [
+      {
+        from: 1,
+        to: 3.2,
+        upper: { fn: 'x' },
+        lower: { fn: '1/x' },
+        hatch: true,
+        hatchGap: 8,
+        color: 'accent',
+      },
+    ],
+    curves: [
+      { fn: 'x', color: 'accent', domain: [0, 3.2] },
+      { fn: '1/x', color: 'accent', domain: [0.32, 3.2] },
+    ],
+    segments: [{ points: [[1, 0], [1, 3.2]], color: 'axis', width: 1.2, dash: '5 4' }],
+    dots: [{ x: 1, y: 1, color: 'ink', r: 3.2 }],
+    notes: [
+      { x: 2.15, y: 2.75, text: 'y = x', anchor: 'start', color: 'accent' },
+      { x: 1.75, y: 0.34, text: 'y = 1/x', anchor: 'start', color: 'accent' },
+      { x: 1.5, y: 1.42, text: '1/x < y < x', anchor: 'start', color: 'ink' },
+      { x: 1.06, y: 2.7, text: 'x = 1', anchor: 'start', color: 'muted' },
+    ],
+  },
+  {
+    id: 'ptms5-02-continuous-example-3',
+    alt: '例 3 的区域 G：单位正方形内夹在抛物线 y = x² 与曲线 y = √x 之间的部分，两条曲线交于 (1, 1)',
+    width: 500,
+    height: 500,
+    x: [-0.15, 1.15],
+    y: [-0.15, 1.15],
+    fills: [
+      {
+        from: 0,
+        to: 1,
+        upper: { fn: 'sqrt(x)' },
+        lower: { fn: 'x^2' },
+        hatch: true,
+        hatchGap: 7,
+        color: 'accent',
+      },
+    ],
+    curves: [
+      { fn: 'sqrt(x)', color: 'accent', domain: [0, 1.15] },
+      { fn: 'x^2', color: 'accent', domain: [0, 1.15] },
+    ],
+    segments: [
+      { points: [[1, 0], [1, 1]], color: 'axis', width: 1.2, dash: '5 4' },
+      { points: [[0, 1], [1, 1]], color: 'axis', width: 1.2, dash: '5 4' },
+    ],
+    dots: [{ x: 1, y: 1, color: 'ink', r: 3.2, label: '(1, 1)', dx: 8, dy: -7 }],
+    xMarks: [{ x: 1, label: '1', dy: 27 }],
+    yMarks: [{ y: 1, label: '1' }],
+    notes: [
+      { x: 0.16, y: 0.62, text: 'y = √x', anchor: 'start', color: 'accent' },
+      { x: 0.66, y: 0.18, text: 'y = x²', anchor: 'start', color: 'accent' },
+      { x: 0.52, y: 0.46, text: 'G', anchor: 'middle', color: 'ink' },
+    ],
+  },
 ];
 
 // ------------------------------------------------------------------ 主流程
